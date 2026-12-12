@@ -1,5 +1,14 @@
 # Ghi chú rà cuboid của Chung — frame 7–11
 
+## Cập nhật bài nộp ngày 12/12/2026
+
+- Chung xác nhận đã sửa xong task 46 và task 48, yêu cầu xuất và push; cho biết Hiếu đã đồng ý thay bản bài nộp của mình.
+- Xuất lại bằng Backup Task chính thức của CVAT: task 46 -> `nop_bai/p1/3.json` (75 Shape, frame 7–11); task 48 -> `nop_bai/p1/5.json` (142 Shape, frame 16–24).
+- Task 48 gồm bản Chung đã xóa các box thừa và 25 box bổ sung có trợ lý AI hỗ trợ đối chiếu task 46, camera và LiDAR. Khi thêm, giữ nguyên 117 Shape có trước.
+- Cả hai bản không có Track, gid để trống. Giữ nguyên các bản xuất đầu tiên trong `nop_bai/p1/goc/`.
+- Kiểm tra JSON backup khớp số lượng, frame và tọa độ đọc từ API; tọa độ hữu hạn, kích thước dương. Kiểm tra repo Phase 1 chỉ còn lỗi thiếu tệp ghép nhóm `nop_bai/p1/nhom.json`; lần cập nhật này chỉ thay hai bài cá nhân.
+- Các mục bên dưới là lịch sử rà trước lần Chung sửa cuối; số lượng và trạng thái cũ không đại diện bản xuất hiện tại.
+
 ## Trạng thái
 
 - Task local: `P1`, task/job `46`, http://localhost:8080/tasks/46/jobs/46.
