@@ -23,6 +23,7 @@ Là người giữ guideline (STT 2) của nhóm BlueTeam (L2, 5 người), tôi
 - **Hiệu chỉnh (frame 0 và 12):** Gán độc lập frame 0 và 12 bằng chế độ Shape, cùng nhóm đối chiếu và ghi quyết định vào `QUYET_DINH.md`. Ca đã ghi: xe bus lớn không có lớp tương ứng trong 5 lớp nên nhóm chốt không gán, áp dụng cho mọi frame.
 - **Phase 1 (cuboid):** Gán cuboid chế độ Shape cho frame 3–7: 75 khối (frame 3: 16, frame 4: 15, frame 5: 15, frame 6: 15, frame 7: 14), gồm 53 Pedestrian, 17 Car, 5 Cyclist; chưa có Track. Xuất `annotations.json` bằng Backup Task, nộp tại `nop_bai/p1/2.json` kèm bản gốc `nop_bai/p1/goc/2.json`. 
 - **Kiểm chéo & sửa lỗi:** 
+    + Đã kiểm chéo (liệt kê trong KIEM_CHEO.md)
 - **Phase 2 (tracking & `gid`):** Phụ trách khúc frame 3–7, gộp các khối Shape của cùng một vật thành Track và gán gid thống nhất với cả nhóm (nhận gid ở frame gối từ người 1, cấp số mới và ghi vào SO_ID.csv). Với vai giữ guideline, tôi ghi các ca chưa rõ phát sinh vào QUYET_DINH.md
 
 ## 4. Bằng chứng
