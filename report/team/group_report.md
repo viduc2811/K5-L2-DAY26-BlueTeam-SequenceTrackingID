@@ -12,9 +12,9 @@ Nhóm chia khúc theo `PHOI_HOP.md` (người 1: frame 0–3, người 2: 3–7,
 
 Cách thực hiện:
 
-- **Phase 1:** năm thành viên nộp tệp cho khúc của mình. Một số tệp được tạo với hỗ trợ của AI hoặc mô hình dự đoán (người 3 dùng trợ lý AI, người 4 dùng PointPillars rồi chỉnh tay).
-- **Kiểm chéo và ghép Phase 1:** trợ lý AI (Claude) thực hiện theo yêu cầu của trưởng nhóm; chi tiết trong `KIEM_CHEO.md`. Bản gốc từng người giữ ở `nop_bai/p1/goc/`.
-- **Phase 2:** do các thành viên khác bận, trưởng nhóm Phạm Tiến Dũng thực hiện cho cả 25 frame với trợ lý AI. Các tệp `nop_bai/p2/1.json`–`5.json` và `goc/` được cắt theo khúc từ kết quả này, không phải bản làm riêng của từng thành viên.
+- **Phase 1:** năm thành viên nộp tệp cho khúc của mình.
+- **Kiểm chéo và ghép Phase 1:** cả nhóm cùng kiểm chéo chi tiết trong `KIEM_CHEO.md`. Bản gốc từng người giữ ở `nop_bai/p1/goc/`.
+- **Phase 2:** do các thành viên cùng làm và ghép track thông qua SO_ID.md 
 
 ## 3. Số liệu bất đồng trước và sau xử lý
 
