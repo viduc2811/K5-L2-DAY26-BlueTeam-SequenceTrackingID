@@ -14,7 +14,7 @@ Cách thực hiện:
 
 - **Phase 1:** năm thành viên nộp tệp cho khúc của mình.
 - **Kiểm chéo và ghép Phase 1:** cả nhóm cùng kiểm chéo chi tiết trong `KIEM_CHEO.md`. Bản gốc từng người giữ ở `nop_bai/p1/goc/`.
-- **Phase 2:** do các thành viên cùng làm và ghép track thông qua SO_ID.md 
+- **Phase 2:** do các thành viên cùng làm và ghép track thông qua SO_ID.csv
 
 ## 3. Số liệu bất đồng trước và sau xử lý
 
