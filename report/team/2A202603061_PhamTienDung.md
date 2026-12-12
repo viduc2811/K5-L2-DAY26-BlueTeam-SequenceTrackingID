@@ -11,14 +11,19 @@
 
 ## 2. Phần việc phụ trách
 
-...
+Là trưởng nhóm (STT 1) của nhóm BlueTeam (L2, 5 người), tôi phụ trách:
+
+- Dựng khung nhóm: điền `TEAM.md`, chép `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md` từ `mau/` ra thư mục gốc, quản lý repo nhóm.
+- Gán cuboid Phase 1 cho khúc frame 0–3 của mình.
+- Ghép tệp của cả nhóm bằng `tools/ghep.py`, xử lý `khac_biet_p1.csv` / `khac_biet_p2.csv`, nộp form Phase 1 và push mốc `Phase 1`.
+- Ở Phase 2, cấp `gid` trước cho khúc 0–3 và ghi vào `SO_ID.csv`.
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** ...
-- **Phase 1 (cuboid):** ...
-- **Kiểm chéo & sửa lỗi:** ...
-- **Phase 2 (tracking & `gid`):** ...
+- **Hiệu chỉnh (frame 0 và 12):** Chưa ghi nhận, sẽ bổ sung sau khi nhóm đối chiếu và chốt trong `QUYET_DINH.md`.
+- **Phase 1 (cuboid):** Tạo task `P1` từ `cvat/d26_nhom_backup.zip` trên CVAT chạy local, gán cuboid chế độ Shape cho frame 0–3: 52 khối (13 khối mỗi frame), chưa có Track. Xuất `annotations.json` bằng Backup Task và nộp tại `nop_bai/p1/1.json`, kèm bản gốc `nop_bai/p1/goc/1.json`.
+- **Kiểm chéo & sửa lỗi:** Chưa thực hiện tại thời điểm viết; sẽ bổ sung sau vòng kiểm chéo (`KIEM_CHEO.md`).
+- **Phase 2 (tracking & `gid`):** Chưa thực hiện tại thời điểm viết; sẽ bổ sung sau khi gộp Track và cấp `gid`.
 
 ## 4. Bằng chứng
 
@@ -28,4 +33,4 @@
 
 ## 5. Tự đánh giá và bài học rút ra
 
-...
+Tại thời điểm viết, tôi đã hoàn thành khung nhóm và phần cuboid Phase 1 của khúc 0–3. Các phần hiệu chỉnh, kiểm chéo và Phase 2 chưa làm xong; tôi sẽ cập nhật mục này sau khi hoàn thành.
