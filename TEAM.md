@@ -58,4 +58,3 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 - **Vai trò & phần việc cụ thể:** Kiểm hướng/kích thước ở các frame gối và `khac_biet*.csv`; viết báo cáo nhóm `report/team/group_report.md`.
 - **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-> **Ghi chú thực hiện Phase 2:** bảng trên là phân công của nhóm. Thực tế Phase 2 do Phạm Tiến Dũng làm cho cả 25 frame với hỗ trợ AI; các tệp `nop_bai/p2/` được cắt theo khúc từ kết quả đó.
